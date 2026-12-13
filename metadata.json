@@ -1,0 +1,6 @@
+{
+  "name": "KaamHisab",
+  "description": "Bilingual (English & Hindi) work attendance calendar, flexible daily earning tracker, irregular pay period calculator, advances, and payslip generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
